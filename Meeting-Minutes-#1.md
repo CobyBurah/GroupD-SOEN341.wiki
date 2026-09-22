@@ -1,4 +1,3 @@
-# Meeting 1 
 _September 21_
 
 ### Attendees: 
