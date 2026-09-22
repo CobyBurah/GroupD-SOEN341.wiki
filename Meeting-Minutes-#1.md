@@ -1,4 +1,4 @@
-_September 21_
+_September 21 4:15PM - 5:55PM_
 
 ### Attendees: 
 * Coby
