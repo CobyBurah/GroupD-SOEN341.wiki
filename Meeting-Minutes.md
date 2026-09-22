@@ -28,6 +28,7 @@ During this meeting, we discussed the following topics:
 | Set up database | Coby | - | Completed | 
 | Create user stories | Parsa | - | Completed |
 | Sprint planning | Eldar | - | Completed |
+| Complete project foundations | Coby | - | Completed |
 | Complete README | Sabrina & Nour | Sept. 21 | In Progress | 
 | Complete Meeting minute Sprint #1 | Nour | Sept. 21 | In Progress |
 | Complete Sprint 1 task breakdown | Coby | TBD | In Progress |
