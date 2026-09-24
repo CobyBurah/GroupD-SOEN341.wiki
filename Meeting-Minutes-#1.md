@@ -16,7 +16,7 @@ During this meeting, we discussed the following topics:
 * The organization of our documentation. 
 
 ## Decisions 
-* Decided to use Supabase for the database, JavaScript as our main programming language, and Vercel to deploy the application. 
+* Decided to use Supabase for the database, TypeScript as our main programming language, and Vercel to deploy the application. 
 * Chose to implement user registration/login and user profile management during the first sprint.  
 * Agreed that Generative AI will be used for the interview practice feature. 
 * Decided to keep track of our AI logs in the repository directory and our meeting minutes on the Wiki.
