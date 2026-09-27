@@ -1,7 +1,8 @@
 _September 24 7:00-7:30_
 
-### Attendees: 
+## Attendees: 
 | Member | Present | 
+|--------|---------|
 | Coby | Present |
 | Sabrina | Present | 
 | Eldar  | Present |
