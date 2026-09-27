@@ -25,12 +25,12 @@ During this meeting, we discussed the following topics:
 | Action Item | Responsible | Deadline | Status | 
 |-------------|-------------|----------|--------| 
 | Set up database | Coby | - | Completed | 
+| Complete Sprint 1 task breakdown | Coby | - | Completed |
 | Create user stories | Parsa | - | Completed |
 | Sprint planning | Eldar | - | Completed |
 | Complete project foundations | Coby | - | Completed |
 | Complete README | Sabrina & Nour | Sept. 21 | In Progress | 
 | Complete Meeting minute Sprint #1 | Nour | Sept. 21 | In Progress |
-| Complete Sprint 1 task breakdown | Coby | TBD | In Progress |
 | Implement user registration/login | TBD | Sept. 26 | Not Started |
 | Implement user profile management | TBD | Sept 26 | Not Started |
 
