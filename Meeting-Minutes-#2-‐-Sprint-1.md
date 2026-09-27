@@ -1,11 +1,13 @@
 _September 24 7:00-7:30_
 
 ### Attendees: 
-* Coby
-* Sabrina
-* Eldar 
-* Nour
-* Noah
+| Member | Present | 
+| Coby | Present |
+| Sabrina | Present | 
+| Eldar  | Present |
+| Nour | Present | 
+| Noah | Present |
+| Parsa | Absent (Notified - conflict with school class) |
 
  
 ## Sprint Discussions  
