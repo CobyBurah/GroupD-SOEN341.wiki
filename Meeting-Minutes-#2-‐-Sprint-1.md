@@ -14,12 +14,14 @@ During this meeting, we discussed the following topics:
  
 
 ## Decisions 
-* 2 People would complete the 2 features due for sprint 1
+* 2 people will complete the 2 features due for sprint 1
 
 ## Action Items 
 | Action Item | Responsible | Deadline | Status | 
 |-------------|-------------|----------|--------| 
 | User Registration and Login | Coby | - | Completed | 
 | User Profile Management | Noah | - | Completed |
+| Complete Meeting minute #2 - Sprint 1 | Sabrina | Sept. 27 | Completed |
+| Complete work document submission Sprint 1 | Sabrina or Nour | Sept. 27 | In progress|
 
 
