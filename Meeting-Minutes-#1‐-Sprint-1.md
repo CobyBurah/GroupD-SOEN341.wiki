@@ -29,7 +29,7 @@ During this meeting, we discussed the following topics:
 | Create user stories | Parsa | - | Completed |
 | Sprint planning | Eldar | - | Completed |
 | Complete project foundations | Coby | - | Completed |
-| Complete README | Sabrina & Nour | Sept. 21 | In Progress | 
+| Complete README | Sabrina & Nour | Sept. 21 | Completed | 
 | Complete Meeting minute Sprint #1 | Nour | Sept. 21 | In Progress |
 | Implement user registration/login | TBD | Sept. 26 | Not Started |
 | Implement user profile management | TBD | Sept 26 | Not Started |
