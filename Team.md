@@ -1,6 +1,5 @@
 # Team
 
-> Draft: each member should check and correct their own row.
 
 | Member | GitHub | Main responsibilities |
 |---|---|---|

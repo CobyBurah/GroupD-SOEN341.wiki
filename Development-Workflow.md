@@ -23,7 +23,7 @@ Priority is tracked with the board's Priority field rather than a label.
 
 ## Branching
 
-- `main` is the only long-lived branch and is protected: changes arrive through pull requests, and 8 CI checks must pass before merging (see [[Testing and CI]]).
+- `main` is the only long-lived branch and is protected: changes arrive through pull requests, 8 CI checks must pass and one teammate other than the author must approve before merging (enforced since Nov 29, #193) (see [[Testing and CI]]).
 - Work happens on short-lived branches named `<type>/<description>`, for example `feature/ai-job-matching`, `fix/job-deadline-enforcement`, `ci/split-workflows`, `docs/sprint4-planning`. The `pr-checks` workflow enforces the naming.
 
 ## Pull requests and code review
